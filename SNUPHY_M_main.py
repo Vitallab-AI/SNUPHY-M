@@ -1,8 +1,8 @@
 import yaml 
 import h5py
 import numpy as np 
-from Trainer.OOOPHY_M_Trainer import Trainer
-from models.OOOPHY_M import OOOPHY_model
+from Trainer.SNUPHY_M_Trainer import Trainer
+from models.SNUPHY_M import OOOPHY_model
 import torch 
 from torch.utils.data import DataLoader
 from utils.models import OOOPHY_M_Dataset
@@ -11,7 +11,7 @@ from utils.set_device import seed_everything
 
 if __name__ == "__main__":
 
-    config_path = './configs/pretrain/OOOPHY_M.yaml'
+    config_path = './configs/pretrain/SNUPHY_M.yaml'
 
     with open(config_path, 'r') as file:
         config = yaml.safe_load(file)
@@ -27,7 +27,7 @@ if __name__ == "__main__":
         
     seed_everything(seed)
 
-    odir = f'./result/OOOPHY_M_{BATCH_SIZE}_{lr}/' 
+    odir = f'./result/SNUPHY_M_{BATCH_SIZE}_{lr}/' 
     if not os.path.exists(odir):
         os.makedirs(odir)
         
@@ -44,15 +44,15 @@ if __name__ == "__main__":
     print(np.std(ppg_train))
     print(np.std(abp_train))
 
-    model = OOOPHY_model(seq_len=1000, patch_size=patch_size, in_chans=1, embed_dim=emb_dim, depth = emb_depth, decoder_embed_dim = decoder_dim, decoder_depth=decoder_depth)
+    model = SNUPHY_model(seq_len=1000, patch_size=patch_size, in_chans=1, embed_dim=emb_dim, depth = emb_depth, decoder_embed_dim = decoder_dim, decoder_depth=decoder_depth)
 
     print('Valid...')
-    val_dataset = OOOPHY_M_Dataset(torch.tensor(ecg_valid, dtype=torch.float32), torch.tensor(ppg_valid, dtype=torch.float32), torch.tensor(abp_valid, dtype=torch.float32))
+    val_dataset = SNUPHY_M_Dataset(torch.tensor(ecg_valid, dtype=torch.float32), torch.tensor(ppg_valid, dtype=torch.float32), torch.tensor(abp_valid, dtype=torch.float32))
     val_loader = DataLoader(val_dataset, batch_size=BATCH_SIZE, shuffle=False, num_workers=4, pin_memory=True, persistent_workers=True) 
     val_cnt = len(ecg_valid)
 
     print('Train...')
-    train_dataset = OOOPHY_M_Dataset(torch.tensor(ecg_train, dtype=torch.float32), torch.tensor(ppg_train, dtype=torch.float32), torch.tensor(abp_train, dtype=torch.float32))
+    train_dataset = SNUPHY_M_Dataset(torch.tensor(ecg_train, dtype=torch.float32), torch.tensor(ppg_train, dtype=torch.float32), torch.tensor(abp_train, dtype=torch.float32))
     train_loader = DataLoader(train_dataset, batch_size=BATCH_SIZE, shuffle=True, num_workers=4, pin_memory=True, persistent_workers=True) 
     train_cnt = len(ecg_train)        
                             
