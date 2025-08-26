@@ -59,7 +59,7 @@ class Trainer:
         return inputs, masking_points
 
     def train(self):
-        wandb.init(project='OOOPHY', name=f'{self.lr} multiply root modal emb revise')
+        wandb.init(project='SNUPHY', name=f'{self.lr} multiply root modal emb revise')
         wandb.watch(self.model, log='all', log_freq=10)
 
         train_cnt = len(self.train_loader.dataset)
