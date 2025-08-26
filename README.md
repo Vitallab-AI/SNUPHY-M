@@ -1,10 +1,10 @@
 # SNUPHY-M: A Masked Representation Learning  to  Interpret Cardiac Functions  Using Multiple Physiological Signals
-This repository contains the implementation of **OOOPHY-M**, a multimodal masked autoencoder framework designed to model cardiovascular function using electrocardiography (ECG), photoplethysmography (PPG), and arterial blood pressure (ABP) signals.  
+This repository contains the implementation of **SNUPHY-M**, a multimodal masked autoencoder framework designed to model cardiovascular function using electrocardiography (ECG), photoplethysmography (PPG), and arterial blood pressure (ABP) signals.  
 Unlike prior SSL studies that rely on unimodal signals, SNUPHY-M learns joint representations across distinct but clinically relevant physiological modalities.
 
 ---
 ## [Overview]
-OOOPHY-M is a self-supervised learning framework for physiological signal modeling, with a focus on cardiovascular function. The framework is designed to reflect real-world clinical constraints by integrating multiple complementary signals (ECG, PPG, ABP) and learning robust representations through various masking strategies.
+SNUPHY-M is a self-supervised learning framework for physiological signal modeling, with a focus on cardiovascular function. The framework is designed to reflect real-world clinical constraints by integrating multiple complementary signals (ECG, PPG, ABP) and learning robust representations through various masking strategies.
 
 Key features include:
 - **Multimodal Representation Learning**: SNUPHY-M jointly models multiple physiological signals, enabling richer representations of cardiovascular function than unimodal approaches.
@@ -18,7 +18,7 @@ Key features include:
 
 ### [Architecture]
 <p align="left">
-    <img src="assets/OOOPHY-M_architecture.png" width="900">
+    <img src="assets/SNUPHY-M_architecture.png" width="900">
 </p>  
 
 ### [Datasets]
