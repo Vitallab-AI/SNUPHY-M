@@ -1,13 +1,13 @@
-# OOOPHY-M: A Masked Representation Learning  to  Interpret Cardiac Functions  Using Multiple Physiological Signals
+# SNUPHY-M: A Masked Representation Learning  to  Interpret Cardiac Functions  Using Multiple Physiological Signals
 This repository contains the implementation of **OOOPHY-M**, a multimodal masked autoencoder framework designed to model cardiovascular function using electrocardiography (ECG), photoplethysmography (PPG), and arterial blood pressure (ABP) signals.  
-Unlike prior SSL studies that rely on unimodal signals, OOOPHY-M learns joint representations across distinct but clinically relevant physiological modalities.
+Unlike prior SSL studies that rely on unimodal signals, SNUPHY-M learns joint representations across distinct but clinically relevant physiological modalities.
 
 ---
 ## [Overview]
 OOOPHY-M is a self-supervised learning framework for physiological signal modeling, with a focus on cardiovascular function. The framework is designed to reflect real-world clinical constraints by integrating multiple complementary signals (ECG, PPG, ABP) and learning robust representations through various masking strategies.
 
 Key features include:
-- **Multimodal Representation Learning**: OOOPHY-M jointly models multiple physiological signals, enabling richer representations of cardiovascular function than unimodal approaches.
+- **Multimodal Representation Learning**: SNUPHY-M jointly models multiple physiological signals, enabling richer representations of cardiovascular function than unimodal approaches.
   
 - **Masking Strategies Designed for Real-World Clinical Scenarios**: We introduce inter-, intra-, and signal-masking techniques that simulate real-world signal loss and asynchrony, helping the model learn to handle missing or incomplete data.
 
@@ -25,7 +25,7 @@ Key features include:
 We used a combination of internal and public datasets for training and evaluation.
 
 - **Internal dataset**  
-  Used for pretraining the OOOPHY-M model. This dataset contains synchronized ECG, PPG, and ABP signals collected from real-world clinical patients. Due to privacy concerns, it cannot be publicly released.
+  Used for pretraining the SNUPHY-M model. This dataset contains synchronized ECG, PPG, and ABP signals collected from real-world clinical patients. Due to privacy concerns, it cannot be publicly released.
 
 - **VitalDB (Open dataset)**  
   Used for evaluating downstream tasks during linear probing.  
@@ -48,8 +48,8 @@ All experiments were run in Python 3.11.9.
 
 ### [Training and Evaluation]
 #### 1. Pretraining
-- **Multimodal SSL (OOOPHY-M):**  
-  Run `OOOPHY_M_main.py` to pretrain the model using ECG, PPG, and ABP with various masking strategies.
+- **Multimodal SSL (SNUPHY-M):**  
+  Run `SNUPHY_M_main.py` to pretrain the model using ECG, PPG, and ABP with various masking strategies.
   
 - **Single-modality SSL:**  
   Run `Single_ssl_main.py` to pretrain using only one signal (ECG or PPG) with inter-masking.
