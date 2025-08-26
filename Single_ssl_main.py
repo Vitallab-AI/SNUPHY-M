@@ -16,7 +16,7 @@ if __name__ == "__main__":
     print('number of gpu:', str(torch.cuda.is_available()))
     print(torch.cuda.device_count())
 
-    config_path = './configs/pretrain/OOOPHY_M.yaml'
+    config_path = './configs/pretrain/SNUPHY_M.yaml'
 
     with open(config_path, 'r') as file:
         config = yaml.safe_load(file)
@@ -32,7 +32,7 @@ if __name__ == "__main__":
         
     seed_everything(seed)
 
-    odir = f'./result/OOOPHY_M_{BATCH_SIZE}_{lr}/' 
+    odir = f'./result/SNUPHY_M_{BATCH_SIZE}_{lr}/' 
     if not os.path.exists(odir):
         os.makedirs(odir)
 
