@@ -1,0 +1,30 @@
+general:
+  random_seed: 0
+  batch_size: 1024
+  patch_size: 50
+  optimizer: adam
+  lr: 0.001
+
+datasets:
+  - name: age_reg_no_filter
+    data_path: './data/time_demo_processed_data.h5'
+    model_type: reg
+
+  - name: time_sv
+    data_path: './data/sv_processed_data.h5'
+    model_type: 'reg' 
+
+  - name: time_hypo_biased_pred5
+    data_path: './data/hypo_processed_data_pred5.h5'
+    model_type: 'cls'
+    num_classes: 1
+
+  - name: time_hypo_biased_pred10
+    data_path: './data/hypo_processed_data_pred10.h5'
+    model_type: 'cls'
+    num_classes: 1
+
+  - name: time_hypo_biased_pred15
+    data_path: './data/hypo_processed_data_pred15.h5'
+    model_type: 'cls'
+    num_classes: 1

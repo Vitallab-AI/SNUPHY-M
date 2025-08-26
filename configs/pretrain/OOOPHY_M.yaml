@@ -1,0 +1,16 @@
+prtraing_multi_mae_data_path: './data/2021_2023_norm_time_hout_data_2sec.h5'
+
+learning_rate: 0.001
+gamma: 0.9
+num_epochs: 100
+batch_size: 4096
+patience: 20
+masking_cnt: 8
+patch_size: 50
+
+emb_dim: 256
+emb_depth: 12
+decoder_dim: 128
+decoder_depth: 4
+
+random_seed: 42

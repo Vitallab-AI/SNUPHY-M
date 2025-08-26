@@ -1,0 +1,135 @@
+absl-py==2.1.0
+accelerate==1.3.0
+aiofiles==24.1.0
+aiosignal==1.3.1
+antlr4-python3-runtime==4.9.3
+astunparse==1.6.3
+attrs==24.2.0
+bidict==0.23.1
+biosppy==2.2.2
+Brotli @ file:///croot/brotli-split_1714483155106/work
+cachetools==5.5.1
+certifi @ file:///croot/certifi_1707229174982/work/certifi
+cffi==1.16.0
+chardet==5.2.0
+charset-normalizer==3.3.2
+click==8.1.7
+contourpy==1.2.1
+cycler==0.12.1
+diskcache==5.6.3
+docker-pycreds==0.4.0
+et-xmlfile==1.1.0
+filelock @ file:///croot/filelock_1700591183607/work
+flatbuffers==24.3.25
+fonttools==4.51.0
+frozenlist==1.5.0
+fsspec==2024.10.0
+gast==0.6.0
+gitdb==4.0.11
+GitPython==3.1.43
+gmpy2 @ file:///work/ci_py311/gmpy2_1676839849213/work
+google-auth==2.38.0
+google-auth-oauthlib==1.2.1
+google-pasta==0.2.0
+grpcio==1.67.1
+h5py==3.12.1
+html5tagger==1.3.0
+httptools==0.6.4
+huggingface-hub==0.28.1
+hydra-core==1.3.2
+idna @ file:///croot/idna_1714398848350/work
+Jinja2==3.1.5
+joblib==1.4.2
+jsonschema==4.23.0
+jsonschema-specifications==2024.10.1
+keras==2.15.0
+kiwisolver==1.4.5
+libclang==18.1.1
+llama_cpp_python==0.3.7
+Markdown==3.7
+markdown-it-py==3.0.0
+MarkupSafe==3.0.2
+matplotlib==3.8.4
+mdurl==0.1.2
+mkl-fft @ file:///croot/mkl_fft_1695058164594/work
+mkl-random @ file:///croot/mkl_random_1695059800811/work
+mkl-service==2.4.0
+ml-dtypes==0.2.0
+mock==5.1.0
+mpmath @ file:///croot/mpmath_1690848262763/work
+msgpack==1.1.0
+multidict==6.1.0
+namex==0.0.8
+networkx @ file:///croot/networkx_1690561992265/work
+neurokit2==0.2.7
+numpy==1.26.4
+nvidia-nccl-cu12==2.25.1
+oauthlib==3.2.2
+omegaconf==2.3.0
+opencv-python==4.10.0.84
+openpyxl==3.1.5
+opt_einsum==3.4.0
+optree==0.13.1
+packaging==24.0
+pandas==2.2.2
+pillow @ file:///croot/pillow_1714398848491/work
+platformdirs==4.2.2
+protobuf==4.25.6
+psutil==6.0.0
+pyasn1==0.6.1
+pyasn1_modules==0.4.1
+pycparser==2.22
+Pygments==2.18.0
+pyparsing==3.1.2
+PySocks @ file:///work/ci_py311/pysocks_1676822712504/work
+python-dateutil==2.9.0.post0
+pytz==2024.1
+pyvital==0.3.5
+PyWavelets==1.7.0
+PyYAML @ file:///croot/pyyaml_1698096049011/work
+ray==2.38.0
+referencing==0.35.1
+regex==2024.11.6
+requests @ file:///croot/requests_1707355572290/work
+requests-oauthlib==2.0.0
+rich==13.9.4
+rpds-py==0.20.0
+rsa==4.9
+safetensors==0.5.2
+sanic==24.6.0
+sanic-routing==23.12.0
+scikit-learn==1.6.1
+scipy==1.13.0
+seaborn==0.13.2
+sentry-sdk==2.7.1
+setproctitle==1.3.3
+shortuuid==1.0.13
+six==1.16.0
+smmap==5.0.1
+soundfile==0.12.1
+sympy @ file:///croot/sympy_1701397643339/work
+tensorboard==2.15.2
+tensorboard-data-server==0.7.2
+tensorflow-estimator==2.15.0
+tensorflow-io-gcs-filesystem==0.37.1
+termcolor==2.5.0
+threadpoolctl==3.5.0
+tokenizers==0.21.0
+torch==2.3.0
+torchaudio==2.3.0
+torchvision==0.18.0
+tqdm==4.66.4
+tracerite==1.1.1
+transformers==4.48.2
+triton==2.3.0
+typing_extensions==4.12.2
+tzdata==2024.1
+ujson==5.10.0
+urllib3==2.2.1
+uvloop==0.21.0
+vitaldb==1.4.11
+wandb==0.17.3
+websockets==14.1
+Werkzeug==3.1.3
+wfdb==4.1.2
+wrapt==1.14.1
